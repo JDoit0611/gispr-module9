@@ -1,0 +1,10 @@
+# R / Quarto
+.Rhistory
+.RData
+.Rproj.user/
+.quarto/
+*_files/
+
+# junk
+.ipynb_checkpoints/
+__pycache__/
